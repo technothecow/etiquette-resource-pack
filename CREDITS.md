@@ -8,7 +8,11 @@ Shared key and tempo: **F# major pentatonic, 84 bpm, 3/4**, to match the plugin'
 |---|---|---|---|---|---|
 | music/arena_waltz.ogg | `etiquette:music.arena` | [Broken Carousel Waltz](https://opengameart.org/content/broken-carousel-waltz) | aroldv | CC-BY 4.0 | G → F# (−1), 86 → 84 bpm, 213.5 s |
 | music/lobby_waltz.ogg | `etiquette:music.lobby` | composed for Etiquette, rendered with the [FluidR3 GM](https://packages.debian.org/fluid-soundfont-gm) soundfont | Etiquette; soundfont by Frank Wen | soundfont MIT | F# major, 75 bpm, 16 bars, 38.4 s loop (768 ticks; `LobbyWaltz` keeps its beat) |
+| music/midnight_waltz_1.ogg to _4 | `etiquette:music.midnight_1` to `_4` | composed for Etiquette (`tools/etiquette-midnight-waltz.py`), rendered with the FluidR3 GM soundfont | Etiquette; soundfont by Frank Wen | soundfont MIT | D# minor, 126 bpm, 32 bars (45.71 s) each and 2 s to ring out over the next |
+| piano/0.ogg to 10 | `etiquette:piano.0` to `.10` | the same tool and soundfont | as above | soundfont MIT | the keys of the lobby's piano, F#4 to F#6, pentatonic |
 | music/backrooms.ogg | `etiquette:music.backrooms` | composed and synthesised for Etiquette (`tools/etiquette-backrooms.py`) | Etiquette | own work | 32 s loop (640 ticks), out of key on purpose |
+| music/backrooms_pipes.ogg | `etiquette:music.backrooms_pipes` | composed and synthesised for Etiquette (`tools/etiquette-backrooms.py`) | Etiquette | own work | 32 s loop (640 ticks), out of key on purpose |
+| music/backrooms_pools.ogg | `etiquette:music.backrooms_pools` | composed and synthesised for Etiquette (`tools/etiquette-backrooms.py`) | Etiquette | own work | 32 s loop (640 ticks), out of key on purpose |
 | music/beat_check.ogg | `etiquette:music.beat_check` | synthesised for Etiquette (`tools/etiquette-beat-check.py`) | Etiquette | own work | 20 clicks, 600 ms apart, for /etiquette calibrate |
 | music/arena_alt_boneyard.ogg | `etiquette:music.arena_alt` | [Skeleton Waltz Theme](https://opengameart.org/content/skeleton-waltz-theme) | Wolfgang_ | CC-BY 4.0 | none (A minor, 80 bpm: not in the shared key) |
 | sfx/law_reveal.ogg | `etiquette:law.reveal` | [Orchestral Stinger – Dramatic Entrance](https://opengameart.org/content/orchestral-stinger-dramatic-entrance) | tcarisland | CC-BY 4.0 | −3 → ends on F# major, cut to 6.5 s |
