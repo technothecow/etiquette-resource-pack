@@ -47,6 +47,8 @@ Not used (downloaded, rejected): Dissonant Waltz (too clashing for the "melodic,
 ## Synthesised in code (original, no licence needed)
 `tools/layers.py`: inst/{musicbox,celesta,harp,pizz,bell_low,glass}, layer/{pulse,ostinato,shimmer,clock}, event/{near_miss,void_fall,heartbeat,join}. All in F# major pentatonic on the 84 bpm clock.
 
+`tools/etiquette-music-key.py`: inst/music_key, the Music Box Key keepsake's own notes.
+
 ## Mixed from CC0 sources
 sfx/law_card_flip.ogg (`etiquette:law.card_flip`, replaces vanilla `item.totem.use`): [10 Book Page Flips](https://opengameart.org/content/10-book-page-flips) (StarNinjas) + [Bell dings/chimes](https://opengameart.org/content/bell-dingschimes) (PWL) + [Pleasing Bell](https://opengameart.org/content/pleasing-bell-sound-effect) (Spring Spring), all CC0.
 
