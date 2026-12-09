@@ -9,6 +9,7 @@ Shared key and tempo: **F# major pentatonic, 84 bpm, 3/4**, to match the plugin'
 | music/arena_waltz.ogg | `etiquette:music.arena` | [Broken Carousel Waltz](https://opengameart.org/content/broken-carousel-waltz) | aroldv | CC-BY 4.0 | G → F# (−1), 86 → 84 bpm, 213.5 s |
 | music/lobby_waltz.ogg | `etiquette:music.lobby` | composed for Etiquette, rendered with the [FluidR3 GM](https://packages.debian.org/fluid-soundfont-gm) soundfont | Etiquette; soundfont by Frank Wen | soundfont MIT | F# major, 75 bpm, 16 bars, 38.4 s loop (768 ticks; `LobbyWaltz` keeps its beat) |
 | music/midnight_waltz_1.ogg to _4 | `etiquette:music.midnight_1` to `_4` | composed for Etiquette (`tools/etiquette-midnight-waltz.py`), rendered with the FluidR3 GM soundfont | Etiquette; soundfont by Frank Wen | soundfont MIT | D# minor, 126 bpm, 32 bars (45.71 s) each and 2 s to ring out over the next |
+| music/clouddrop_01.ogg to _24, clouddrop/b000.ogg to b371.ogg | `etiquette:music.clouddrop_1` to `_24`, `etiquette:clouddrop.lead.000` to `.371` | Clouddrop (Bandcamp) (1.7, the third record), from the 128 kbps Bandcamp stream, separated into stems with Demucs (htdemucs) | Jamie Paige | CC BY-NC-SA 4.0: our cut and its stems are shared under the same licence | the 4:08 cut, song bars 9-62 and 92-130, 90 bpm, D major; the bed (drums, bass, 12% of the rest) in 4-bar files (10.67 s, plus 80 ms of the next to ring over it); the melody and voices one file per beat (0.67 s + 40 ms). Vorbis q4 |
 | piano/0.ogg to 10 | `etiquette:piano.0` to `.10` | the same tool and soundfont | as above | soundfont MIT | the keys of the lobby's piano, F#4 to F#6, pentatonic |
 | music/backrooms.ogg | `etiquette:music.backrooms` | composed and synthesised for Etiquette (`tools/etiquette-backrooms.py`) | Etiquette | own work | 32 s loop (640 ticks), out of key on purpose |
 | music/backrooms_pipes.ogg | `etiquette:music.backrooms_pipes` | composed and synthesised for Etiquette (`tools/etiquette-backrooms.py`) | Etiquette | own work | 32 s loop (640 ticks), out of key on purpose |
@@ -53,3 +54,6 @@ Not used (downloaded, rejected): Dissonant Waltz (too clashing for the "melodic,
 sfx/law_card_flip.ogg (`etiquette:law.card_flip`, replaces vanilla `item.totem.use`): [10 Book Page Flips](https://opengameart.org/content/10-book-page-flips) (StarNinjas) + [Bell dings/chimes](https://opengameart.org/content/bell-dingschimes) (PWL) + [Pleasing Bell](https://opengameart.org/content/pleasing-bell-sound-effect) (Spring Spring), all CC0.
 
 Arena music re-timed on Dec 4: tempo factor 0.98243 (was 0.9753), start trimmed 45 ms, so it runs at 84.0 bpm with beat 1 at 0 s; 214.25 s = 300 beats.
+
+## Crisp set (1.7)
+`sounds/crisp/**`: synthesised for Etiquette (`tools/etiquette-crisp-sounds.py`), own work, no samples.
